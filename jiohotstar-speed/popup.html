@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Playback speed</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Playback speed</h1>
+        <span class="site">JioHotstar</span>
+      </header>
+
+      <section class="readout">
+        <button id="slower" type="button" aria-label="Slower">−</button>
+        <output id="value" aria-live="polite">1×</output>
+        <button id="faster" type="button" aria-label="Faster">+</button>
+      </section>
+
+      <input id="slider" type="range" min="0.25" max="4" step="0.05" value="1" aria-label="Playback speed" />
+      <div class="scale"><span>0.25×</span><span>4×</span></div>
+
+      <div class="presets" id="presets" role="group" aria-label="Preset speeds"></div>
+
+      <label class="toggle">
+        <input type="checkbox" id="overlay" checked />
+        <span>Show the control on the video</span>
+      </label>
+
+      <footer>
+        <span><kbd>]</kbd> faster</span>
+        <span><kbd>[</kbd> slower</span>
+        <span><kbd>\</kbd> 1× / last speed</span>
+      </footer>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
